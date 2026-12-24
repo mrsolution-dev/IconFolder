@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+release/
+
+# Local settings and secrets
+.env
+.env.*
+*.local
+*.local.*
+*.pem
+*.key
+*.pfx
+
+# Binaries are published through releases, not Git
+*.exe
+*.msi
+*.pdb
+*.zip
+
+# Editors, OS, assistants
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+desktop.ini

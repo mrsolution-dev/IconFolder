@@ -1,0 +1,9 @@
+# Runtime packages. Exact versions and hashes for Windows x64 and Python 3.12.
+pillow==13.0.0 \
+    --hash=sha256:ff3fe9eb621fbb9db4c4be33ab946f6bac5f98ab50ca8d3260503653656c961b
+PySide6_Essentials==6.12.1 \
+    --hash=sha256:b5b31abbf2d5c64e8b756d81b198744ef62b0a3c47f0e33ca87523fdd369a9ea
+PySide6_Pdf==6.12.1.140 \
+    --hash=sha256:e52e2bdac52639e09ad5067ef7b1e91f3a1dc992107658e1f500ff2b35bd4f75
+shiboken6==6.12.1 \
+    --hash=sha256:2f1946526681a6b18c5cb9bc3dd40c30d1eb1e074d5ae092ab05ecdd9b50b8ff
